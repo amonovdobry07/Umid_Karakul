@@ -21,6 +21,7 @@ import tavar13 from "../assets/maxsulotlar/maxsulot_13__250sum.jpg"
 import tavar14 from "../assets/maxsulotlar/maxsulot_14__250sum.jpg"
 import tavar15 from "../assets/maxsulotlar/maxsulot_15__300sum.jpg"
 
+
 // Mahsulotlar massivi (Narxlardan "so'm" olib tashlandi, faqat raqam qoldi)
 const allProducts = [
   { id: 1, name: "pr_name_1", desc: "pr_desc_1", price: "450 000", category: "bosh-kiyim", tag: "Limited", image: tavar1 },
