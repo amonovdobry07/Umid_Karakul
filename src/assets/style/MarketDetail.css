@@ -1,0 +1,144 @@
+/* Umumiy sahifa sozlamalari */
+.md-page-wrapper {
+    background-color: #000;
+    min-height: 100vh; /* Footerni pastga tushirish uchun */
+    width: 100%;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+}
+
+.md-main-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 30px 20px;
+    width: 100%;
+}
+
+/* Header: Logo va Title */
+.md-top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #222;
+    padding-bottom: 20px;
+}
+
+.md-minimal-back {
+    background: transparent;
+    border: 1px solid #444;
+    color: #fff;
+    padding: 8px 15px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    border-radius: 0;
+}
+
+.md-brand-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.md-small-logo {
+    height: 40px; /* Logo kichraytirildi */
+    width: auto;
+    object-fit: contain;
+}
+
+.md-brand-title {
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    font-weight: 800;
+    margin: 0;
+}
+
+/* Description */
+.md-desc-section {
+    margin: 30px 0;
+}
+
+.md-line {
+    width: 40px;
+    height: 3px;
+    margin-bottom: 15px;
+}
+
+.md-desc-section p {
+    color: #888;
+    max-width: 600px;
+    font-size: 0.9rem;
+}
+
+/* ELEMENTS GALLERY: Asosiy e'tibor shu yerda */
+.md-elements-gallery {
+    margin-top: 20px;
+}
+
+.md-gallery-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr; /* 1-rasm katta, qolganlar yonma-yon */
+    grid-template-rows: 300px 300px;
+    gap: 15px;
+}
+
+.md-gallery-item {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #222;
+    background: #111;
+}
+
+.md-gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+    filter: brightness(0.7);
+}
+
+/* Birinchi rasm katta bo'lib turishi uchun */
+.item-1 {
+    grid-row: span 2;
+}
+
+.md-gallery-item:hover img {
+    transform: scale(1.05);
+    filter: brightness(1);
+}
+
+.md-img-overlay {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: rgba(0,0,0,0.8);
+    padding: 5px 15px;
+    font-family: monospace;
+    font-size: 12px;
+}
+
+/* Tugma */
+.md-bottom-actions {
+    margin-top: 40px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.md-visit-btn {
+    border: none;
+    padding: 18px 50px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+    border-radius: 0;
+    text-transform: uppercase;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .md-gallery-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(3, 300px);
+    }
+}
